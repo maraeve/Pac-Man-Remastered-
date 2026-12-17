@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Pac-Man Smooth</title>
+<title>Pac-Man Remastered</title>
 
 <style>
 * {
@@ -151,9 +151,9 @@ canvas {
 
 <canvas id="gameCanvas" width="420" height="540"></canvas>
 
-<div id="message">Premi GIOCA per iniziare!</div>
+<div id="message">Press PLAY to start!</div>
 
-<button id="startBtn" type="button">GIOCA</button>
+<button id="startBtn" type="button">PLAY</button>
 
 <div class="controls">
   <button class="up" data-dir="up">▲</button>
@@ -382,10 +382,10 @@ function startGame() {
   updateStats();
 
   document.getElementById("message").textContent=
-    "Raccogli tutti i pallini!";
+    "Collect all the balls!";
 
   document.getElementById("startBtn").textContent=
-    "RICOMINCIA";
+    "RESTART";
 
   lastTime=performance.now();
   frameId=requestAnimationFrame(loop);
